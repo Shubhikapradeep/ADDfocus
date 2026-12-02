@@ -1,0 +1,32 @@
+ADDfocus - Sources used / Acknowledgements
+
+LEARN ABOUT ADHD (educational text)
+- The three pages "Symptoms of ADHD" (ADHDsymp.txt), "Common issues with ADHD"
+  (ADHDiss.txt) and "How to tackle ADHD" (ADHDhelp.txt) are the original texts
+  written for ADDfocus and are shown exactly as supplied.
+- [Author to complete] The original project did not include the references these
+  pages were based on. Please list them here (title, organisation, link, date
+  accessed) before sharing the app.
+- Note : Use of this program is at your own discretion and does not act as a
+  substitute for medical advice, diagnosis or treatment.
+
+FOCUS TECHNIQUE
+- Pomodoro Technique: a time-management method created by Francesco Cirillo.
+  ADDfocus uses 25-minute focus sessions, 5-minute short breaks and a 15-minute
+  long break after every four completed focus sessions.
+
+SOFTWARE
+- Python and Tkinter (Python Software Foundation License).
+
+FONTS (bundled in assets/fonts, used only while ADDfocus is running)
+- Pixelify Sans - Copyright 2021 The Pixelify Sans Project Authors
+  (https://github.com/eifetx/Pixelify-Sans). SIL Open Font License 1.1.
+- Silkscreen - Copyright 2001 The Silkscreen Project Authors
+  (https://github.com/googlefonts/silkscreen). SIL Open Font License 1.1.
+  Full licence texts: assets/fonts/OFL-PixelifySans.txt, assets/fonts/OFL-Silkscreen.txt
+
+ART AND DESIGN
+- All pixel-art icons and block textures are original artwork drawn in code for
+  ADDfocus (ui/pixelart.py). The look is inspired by blocky voxel-game worlds;
+  ADDfocus is not affiliated with or endorsed by Mojang Studios or Microsoft,
+  and uses no Minecraft assets.
