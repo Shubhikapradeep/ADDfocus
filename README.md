@@ -3,6 +3,9 @@
 An ADHD support and productivity tool with a blocky, Overworld-inspired pixel look.
 It's a Python/Tkinter desktop app with an optional console mode.
 
+I first made ADDfocus as my 12th grade final Python project. The original script is kept in
+[`legacy/ADDfocus_original.py`](legacy/ADDfocus_original.py); this version builds on it with a new interface.
+
 ## Preview
 
 ![World screen](docs/world.png)
