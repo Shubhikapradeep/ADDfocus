@@ -3,6 +3,18 @@
 An ADHD support and productivity tool with a blocky, Overworld-inspired pixel look.
 It's a Python/Tkinter desktop app with an optional console mode.
 
+## Preview
+
+![World screen](docs/world.png)
+
+| Focus Timer | Quest Journal |
+|---|---|
+| ![Focus Timer](docs/timer.png) | ![Quest Journal](docs/journal.png) |
+
+![Objectives](docs/objectives.png)
+
+## Screens
+
 | Hotbar key | Section (original name) | What it does |
 |---|---|---|
 | 1 | **ADHD Library** (Learn about ADHD) | The three original pages, shown word for word, with the original disclaimer pinned above each |
