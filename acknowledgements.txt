@@ -4,9 +4,17 @@ LEARN ABOUT ADHD (educational text)
 - The three pages "Symptoms of ADHD" (ADHDsymp.txt), "Common issues with ADHD"
   (ADHDiss.txt) and "How to tackle ADHD" (ADHDhelp.txt) are the original texts
   written for ADDfocus and are shown exactly as supplied.
-- [Author to complete] The original project did not include the references these
-  pages were based on. Please list them here (title, organisation, link, date
-  accessed) before sharing the app.
+- The original references for these pages were not recorded. Treat the text as
+  unverified general information, not medical advice.
+- The symptom list closely matches wording found on NHS pages, for example:
+  https://nhsdorset.nhs.uk/neurodiversity/explore/adhd/
+- Further reading (not the original sources), links checked December 2026:
+  NHS, ADHD in adults:
+  https://www.nhs.uk/conditions/adhd-adults/
+  CDC, ADHD in Children:
+  https://www.cdc.gov/adhd/about/index.html
+  US National Institute of Mental Health, ADHD:
+  https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd
 - Note : Use of this program is at your own discretion and does not act as a
   substitute for medical advice, diagnosis or treatment.
 
